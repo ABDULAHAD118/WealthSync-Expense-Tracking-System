@@ -36,3 +36,7 @@
 git clone https://github.com/ABDULAHAD118/WealthSync-Expense-Tracking-System.git
 cd WealthSync-Expense-Tracking-System
 ```
+
+---
+
+Built by [Abdulahad Hussain](https://abdulahadhussain.com), full stack software engineer. Read the [case study](https://abdulahadhussain.com/work/wealthsync).
