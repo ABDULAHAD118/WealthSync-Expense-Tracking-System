@@ -10,6 +10,12 @@ const AuthLayout = ({ children }: { children: ReactNode }) => {
                     WealthSync
                 </h2>
                 {children}
+                <p className="mt-8 text-xs text-gray-500">
+                    Built by{' '}
+                    <a href="https://abdulahadhussain.com" className="text-purple-800 hover:underline">
+                        Abdulahad Hussain
+                    </a>
+                </p>
             </div>
             <div className="bg-auth-bg-img relative hidden h-screen w-[48vw] overflow-hidden bg-violet-50 bg-cover bg-center bg-no-repeat p-8 md:block">
                 <div className="absolute -top-7 -left-5 h-48 w-48 rounded-[40px] bg-purple-600" />
